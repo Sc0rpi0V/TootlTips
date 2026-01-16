@@ -1,0 +1,108 @@
+{
+  "title": "Grand Quiz Cinéma et Séries – Niveau Confirmé",
+  "minimum_score": 12,
+  "success_message": "Excellent score ! Vous avez une solide culture cinéma et séries.",
+  "failure_message": "Pas mal, mais il reste encore quelques classiques à découvrir.",
+  "questions": [
+    {
+      "question": "Dans quel film trouve-t-on le personnage de Neo ?",
+      "choices": ["Matrix", "Inception", "Blade Runner", "Minority Report"],
+      "correct_answer": "Matrix"
+    },
+    {
+      "question": "Quelle série se déroule principalement à Westeros ?",
+      "choices": ["Game of Thrones", "The Witcher", "Vikings", "Rome"],
+      "correct_answer": "Game of Thrones"
+    },
+    {
+      "question": "Qui réalise le film 'Inception' ?",
+      "choices": ["Christopher Nolan", "Steven Spielberg", "James Cameron", "Ridley Scott"],
+      "correct_answer": "Christopher Nolan"
+    },
+    {
+      "question": "Dans quelle série trouve-t-on le personnage de Eleven ?",
+      "choices": ["Stranger Things", "Dark", "The OA", "Lost"],
+      "correct_answer": "Stranger Things"
+    },
+    {
+      "question": "Quel film met en scène un parc d’attractions avec des dinosaures ?",
+      "choices": ["Jurassic Park", "King Kong", "Godzilla", "Avatar"],
+      "correct_answer": "Jurassic Park"
+    },
+    {
+      "question": "Quel acteur joue Wolverine dans la saga X-Men ?",
+      "choices": ["Hugh Jackman", "Ryan Reynolds", "Chris Pratt", "Tom Hardy"],
+      "correct_answer": "Hugh Jackman"
+    },
+    {
+      "question": "Dans quelle série suit-on un professeur de chimie devenu criminel ?",
+      "choices": ["Breaking Bad", "Ozark", "Narcos", "The Wire"],
+      "correct_answer": "Breaking Bad"
+    },
+    {
+      "question": "Quel film raconte l’histoire du naufrage d’un célèbre paquebot ?",
+      "choices": ["Titanic", "Pearl Harbor", "Poseidon", "The Perfect Storm"],
+      "correct_answer": "Titanic"
+    },
+    {
+      "question": "Quel est le prénom du détective Columbo ?",
+      "choices": ["Jamais révélé", "Frank", "John", "Peter"],
+      "correct_answer": "Jamais révélé"
+    },
+    {
+      "question": "Dans quel film trouve-t-on le personnage de Forrest Gump ?",
+      "choices": ["Forrest Gump", "Philadelphia", "Big", "Cast Away"],
+      "correct_answer": "Forrest Gump"
+    },
+    {
+      "question": "Quelle série suit des survivants après un crash d’avion ?",
+      "choices": ["Lost", "The Leftovers", "Manifest", "Dark"],
+      "correct_answer": "Lost"
+    },
+    {
+      "question": "Quel film d’animation met en scène une famille de super-héros ?",
+      "choices": ["Les Indestructibles", "Toy Story", "Cars", "Shrek"],
+      "correct_answer": "Les Indestructibles"
+    },
+    {
+      "question": "Qui joue Jack Sparrow dans Pirates des Caraïbes ?",
+      "choices": ["Johnny Depp", "Orlando Bloom", "Brad Pitt", "Leonardo DiCaprio"],
+      "correct_answer": "Johnny Depp"
+    },
+    {
+      "question": "Dans quelle série suit-on des braqueurs avec des masques de Dali ?",
+      "choices": ["La Casa de Papel", "Narcos", "Elite", "Vis a Vis"],
+      "correct_answer": "La Casa de Papel"
+    },
+    {
+      "question": "Quel film se déroule dans un hôtel hanté appelé l’Overlook ?",
+      "choices": ["Shining", "Psychose", "Ça", "Sixième Sens"],
+      "correct_answer": "Shining"
+    },
+    {
+      "question": "Quel acteur incarne Batman dans 'The Dark Knight' ?",
+      "choices": ["Christian Bale", "Ben Affleck", "Michael Keaton", "Val Kilmer"],
+      "correct_answer": "Christian Bale"
+    },
+    {
+      "question": "Quelle série met en scène un parc futuriste peuplé d’androïdes ?",
+      "choices": ["Westworld", "Black Mirror", "Altered Carbon", "Foundation"],
+      "correct_answer": "Westworld"
+    },
+    {
+      "question": "Dans quel film un homme revit sans cesse la même journée ?",
+      "choices": ["Un jour sans fin", "Matrix", "Looper", "Edge of Tomorrow"],
+      "correct_answer": "Un jour sans fin"
+    },
+    {
+      "question": "Quel est le nom du hobbit principal dans Le Seigneur des Anneaux ?",
+      "choices": ["Frodon", "Sam", "Bilbon", "Pippin"],
+      "correct_answer": "Frodon"
+    },
+    {
+      "question": "Quel film met en scène un robot nommé WALL-E ?",
+      "choices": ["WALL-E", "Robots", "Big Hero 6", "Astro Boy"],
+      "correct_answer": "WALL-E"
+    }
+  ]
+}

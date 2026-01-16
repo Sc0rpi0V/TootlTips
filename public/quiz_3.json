@@ -1,0 +1,158 @@
+{
+  "title": "Mega Quiz Films et Séries – Expert",
+  "minimum_score": 18,
+  "success_message": "Impressionnant ! Vous êtes un expert du 7ᵉ art et des séries.",
+  "failure_message": "Bon effort, mais il reste encore des chefs-d'œuvre à découvrir.",
+  "questions": [
+    {
+      "question": "Qui réalise 'Pulp Fiction' ?",
+      "choices": ["Quentin Tarantino", "Martin Scorsese", "Guy Ritchie", "David Fincher"],
+      "correct_answer": "Quentin Tarantino"
+    },
+    {
+      "question": "Dans quelle série trouve-t-on le personnage de Jon Snow ?",
+      "choices": ["Game of Thrones", "The Witcher", "Vikings", "Rome"],
+      "correct_answer": "Game of Thrones"
+    },
+    {
+      "question": "Quel film met en scène un combat clandestin ?",
+      "choices": ["Fight Club", "Rocky", "Warrior", "Creed"],
+      "correct_answer": "Fight Club"
+    },
+    {
+      "question": "Quel est le nom du vaisseau de Han Solo ?",
+      "choices": ["Faucon Millenium", "X-Wing", "Star Destroyer", "Executor"],
+      "correct_answer": "Faucon Millenium"
+    },
+    {
+      "question": "Quelle série est une anthologie de science-fiction ?",
+      "choices": ["Black Mirror", "Dark", "The Expanse", "Lost"],
+      "correct_answer": "Black Mirror"
+    },
+    {
+      "question": "Quel film se déroule sur la planète Pandora ?",
+      "choices": ["Avatar", "Dune", "Star Wars", "Valerian"],
+      "correct_answer": "Avatar"
+    },
+    {
+      "question": "Qui joue le Joker dans 'The Dark Knight' ?",
+      "choices": ["Heath Ledger", "Joaquin Phoenix", "Jared Leto", "Jack Nicholson"],
+      "correct_answer": "Heath Ledger"
+    },
+    {
+      "question": "Dans quelle série suit-on des hackers menés par Elliot ?",
+      "choices": ["Mr Robot", "Silicon Valley", "Blacklist", "Person of Interest"],
+      "correct_answer": "Mr Robot"
+    },
+    {
+      "question": "Quel film raconte l’histoire de gladiateurs dans la Rome antique ?",
+      "choices": ["Gladiator", "Troie", "300", "Ben-Hur"],
+      "correct_answer": "Gladiator"
+    },
+    {
+      "question": "Quelle série est adaptée de romans d’Andrzej Sapkowski ?",
+      "choices": ["The Witcher", "Wheel of Time", "Shadow and Bone", "Foundation"],
+      "correct_answer": "The Witcher"
+    },
+    {
+      "question": "Quel film met en scène un monde simulé par des machines ?",
+      "choices": ["Matrix", "Inception", "Tron", "Minority Report"],
+      "correct_answer": "Matrix"
+    },
+    {
+      "question": "Quel acteur joue Deadpool ?",
+      "choices": ["Ryan Reynolds", "Chris Evans", "Paul Rudd", "Mark Ruffalo"],
+      "correct_answer": "Ryan Reynolds"
+    },
+    {
+      "question": "Dans quelle série se déroule une apocalypse zombie ?",
+      "choices": ["The Walking Dead", "The Last of Us", "Z Nation", "Black Summer"],
+      "correct_answer": "The Walking Dead"
+    },
+    {
+      "question": "Quel film d’animation met en scène un ogre vert ?",
+      "choices": ["Shrek", "Monstres & Cie", "Kung Fu Panda", "Madagascar"],
+      "correct_answer": "Shrek"
+    },
+    {
+      "question": "Quel réalisateur est connu pour 'Seven' et 'Fight Club' ?",
+      "choices": ["David Fincher", "Christopher Nolan", "Ridley Scott", "Michael Mann"],
+      "correct_answer": "David Fincher"
+    },
+    {
+      "question": "Quelle série suit une famille de criminels à Birmingham ?",
+      "choices": ["Peaky Blinders", "Boardwalk Empire", "Ozark", "Gomorra"],
+      "correct_answer": "Peaky Blinders"
+    },
+    {
+      "question": "Dans quel film trouve-t-on le personnage de Maximus ?",
+      "choices": ["Gladiator", "Troie", "300", "Braveheart"],
+      "correct_answer": "Gladiator"
+    },
+    {
+      "question": "Quel film se déroule presque entièrement dans l’espace ?",
+      "choices": ["Gravity", "Interstellar", "Alien", "Passengers"],
+      "correct_answer": "Gravity"
+    },
+    {
+      "question": "Quelle série raconte des voyages dans le temps complexes ?",
+      "choices": ["Dark", "Lost", "Fringe", "12 Monkeys"],
+      "correct_answer": "Dark"
+    },
+    {
+      "question": "Qui réalise 'Interstellar' ?",
+      "choices": ["Christopher Nolan", "Denis Villeneuve", "James Cameron", "Ridley Scott"],
+      "correct_answer": "Christopher Nolan"
+    },
+    {
+      "question": "Quel film met en scène un pianiste pendant la Seconde Guerre mondiale ?",
+      "choices": ["Le Pianiste", "La Liste de Schindler", "Dunkerque", "Fury"],
+      "correct_answer": "Le Pianiste"
+    },
+    {
+      "question": "Quelle série se déroule dans une prison ?",
+      "choices": ["Prison Break", "Oz", "Vis a Vis", "Orange Is the New Black"],
+      "correct_answer": "Prison Break"
+    },
+    {
+      "question": "Quel film est adapté d’un roman de Stephen King ?",
+      "choices": ["Shining", "Psychose", "Seven", "Usual Suspects"],
+      "correct_answer": "Shining"
+    },
+    {
+      "question": "Quel est le prénom de Skywalker dans Star Wars ?",
+      "choices": ["Luke", "Anakin", "Leia", "Obi-Wan"],
+      "correct_answer": "Luke"
+    },
+    {
+      "question": "Dans quelle série suit-on des adolescents aux pouvoirs surnaturels ?",
+      "choices": ["Stranger Things", "The OA", "Heroes", "Umbrella Academy"],
+      "correct_answer": "Stranger Things"
+    },
+    {
+      "question": "Quel film met en scène des rêves imbriqués ?",
+      "choices": ["Inception", "Matrix", "Paprika", "Tenet"],
+      "correct_answer": "Inception"
+    },
+    {
+      "question": "Quelle série met en scène des survivants dans un bunker ?",
+      "choices": ["The 100", "Lost", "Snowpiercer", "Silo"],
+      "correct_answer": "The 100"
+    },
+    {
+      "question": "Quel film raconte l’ascension et la chute de Jordan Belfort ?",
+      "choices": ["Le Loup de Wall Street", "Casino", "Scarface", "Blow"],
+      "correct_answer": "Le Loup de Wall Street"
+    },
+    {
+      "question": "Quel acteur incarne Sherlock dans la série BBC ?",
+      "choices": ["Benedict Cumberbatch", "Robert Downey Jr.", "Jonny Lee Miller", "Ian McKellen"],
+      "correct_answer": "Benedict Cumberbatch"
+    },
+    {
+      "question": "Quel film se déroule dans un futur désertique avec des poursuites ?",
+      "choices": ["Mad Max: Fury Road", "Blade Runner", "Dune", "Oblivion"],
+      "correct_answer": "Mad Max: Fury Road"
+    }
+  ]
+}

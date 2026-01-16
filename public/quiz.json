@@ -1,0 +1,63 @@
+{
+  "title": "Questionnaire sur les Films et Séries",
+  "minimum_score": 6,
+  "success_message": "Félicitations! Vous êtes un véritable cinéphile!",
+  "failure_message": "Dommage! Vous devriez regarder plus de films et séries.",
+  "questions": [
+    {
+      "question": "Dans quel film trouve-t-on le personnage de Jack Dawson?",
+      "choices": ["Titanic", "Le Seigneur des Anneaux", "Inception", "Avatar"],
+      "correct_answer": "Titanic"
+    },
+    {
+      "question": "Quelle série met en scène le personnage de Walter White?",
+      "choices": ["Breaking Bad", "Stranger Things", "Game of Thrones", "The Walking Dead"],
+      "correct_answer": "Breaking Bad"
+    },
+    {
+      "question": "Dans quel film Harry Potter rencontre-t-il pour la première fois Lord Voldemort?",
+      "choices": [
+        "Harry Potter à l'école des sorciers",
+        "Harry Potter et la Chambre des secrets",
+        "Harry Potter et le Prisonnier d'Azkaban",
+        "Harry Potter et la Coupe de feu"
+      ],
+      "correct_answer": "Harry Potter à l'école des sorciers"
+    },
+    {
+      "question": "Quel est le nom de l'intelligence artificielle dans '2001: L'Odyssée de l'espace'?",
+      "choices": ["HAL 9000", "Siri", "Cortana", "Jarvis"],
+      "correct_answer": "HAL 9000"
+    },
+    {
+      "question": "Qui joue le rôle principal dans la série 'Sherlock' de la BBC?",
+      "choices": ["Benedict Cumberbatch", "David Tennant", "Matt Smith", "Tom Hiddleston"],
+      "correct_answer": "Benedict Cumberbatch"
+    },
+    {
+      "question": "Quel film d’animation raconte l’histoire d’un rat qui devient chef cuisinier?",
+      "choices": ["Ratatouille", "Zootopie", "Le Roi Lion", "Shrek"],
+      "correct_answer": "Ratatouille"
+    },
+    {
+      "question": "Dans la série 'Stranger Things', comment s’appelle le monde parallèle?",
+      "choices": ["L’Upside Down", "Le Monde Inversé", "Le Nether", "La Dimension X"],
+      "correct_answer": "L’Upside Down"
+    },
+    {
+      "question": "Quel acteur incarne Tony Stark dans le Marvel Cinematic Universe?",
+      "choices": ["Robert Downey Jr.", "Chris Hemsworth", "Chris Evans", "Mark Ruffalo"],
+      "correct_answer": "Robert Downey Jr."
+    },
+    {
+      "question": "Dans 'Le Seigneur des Anneaux', qui détruit l'Anneau Unique?",
+      "choices": ["Frodon", "Gandalf", "Aragorn", "Sauron"],
+      "correct_answer": "Frodon"
+    },
+    {
+      "question": "Dans quel film Leonardo DiCaprio joue-t-il un escroc professionnel et un maître du déguisement?",
+      "choices": ["Attrape-moi si tu peux", "Inception", "The Revenant", "Shutter Island"],
+      "correct_answer": "Attrape-moi si tu peux"
+    }
+  ]
+}
